@@ -1,0 +1,1906 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:10:48Z",
+  "repositories": [
+    {
+      "id": 1375382253,
+      "name": "NandhaKishorM/laya",
+      "stars": 36422
+    },
+    {
+      "id": 1373655162,
+      "name": "browser-use/jev-ultrafast",
+      "stars": 25107
+    },
+    {
+      "id": 1375069862,
+      "name": "jaredpalmer/kev",
+      "stars": 10891
+    },
+    {
+      "id": 1379574728,
+      "name": "jev-chat/jev-chat-jarvis",
+      "stars": 8681
+    },
+    {
+      "id": 1374005005,
+      "name": "tamaratran/fast-jev-compaction",
+      "stars": 8078
+    },
+    {
+      "id": 1372482979,
+      "name": "TheoLeeCJ/SemIf-OpenJev",
+      "stars": 5045
+    },
+    {
+      "id": 1388482474,
+      "name": "dzhng/jevgrep",
+      "stars": 3383
+    },
+    {
+      "id": 1373659194,
+      "name": "jarrodwatts/jev-trader",
+      "stars": 3177
+    },
+    {
+      "id": 1345508845,
+      "name": "typesafe-ai/skills",
+      "stars": 2957
+    },
+    {
+      "id": 1374561793,
+      "name": "yibie/awesome-jev",
+      "stars": 2694
+    },
+    {
+      "id": 1374702542,
+      "name": "TianyuCodings/NanoJev",
+      "stars": 2624
+    },
+    {
+      "id": 1379166549,
+      "name": "nokia-applied-research/AnyJev",
+      "stars": 1742
+    },
+    {
+      "id": 1384260430,
+      "name": "ollaya-dev/ollaya",
+      "stars": 1531
+    },
+    {
+      "id": 1376380583,
+      "name": "kerpopule/hermes-jev-skills",
+      "stars": 1399
+    },
+    {
+      "id": 1375026016,
+      "name": "realZachi/pg-jev",
+      "stars": 1393
+    },
+    {
+      "id": 1372867305,
+      "name": "vinnylarouge/jevlike",
+      "stars": 1376
+    },
+    {
+      "id": 1373440611,
+      "name": "awlevin/typesafe-computer-use",
+      "stars": 1336
+    },
+    {
+      "id": 1377318357,
+      "name": "receptron/laya",
+      "stars": 1137
+    },
+    {
+      "id": 1380683591,
+      "name": "AgriciDaniel/jev-seo",
+      "stars": 1132
+    },
+    {
+      "id": 1376757283,
+      "name": "heyjunpenn/awesome-jev",
+      "stars": 1114
+    },
+    {
+      "id": 1375500090,
+      "name": "wy-coliney/jev-browser-use",
+      "stars": 1103
+    },
+    {
+      "id": 1381152958,
+      "name": "anishfn/shapeshift",
+      "stars": 1098
+    },
+    {
+      "id": 1271314891,
+      "name": "momozi1996/momo-code",
+      "stars": 1008
+    },
+    {
+      "id": 1378880709,
+      "name": "Rizzo-AI-Academy/rizzo-flow",
+      "stars": 986
+    },
+    {
+      "id": 1385884737,
+      "name": "mode-io/vllm-jev",
+      "stars": 955
+    },
+    {
+      "id": 842982339,
+      "name": "feder-cr/jev",
+      "stars": 947
+    },
+    {
+      "id": 1379929433,
+      "name": "jev-chat/jev-chat-windows",
+      "stars": 918
+    },
+    {
+      "id": 1375639479,
+      "name": "razorback16/openjev",
+      "stars": 817
+    },
+    {
+      "id": 1174519898,
+      "name": "samuelfaj/distill",
+      "stars": 792
+    },
+    {
+      "id": 1204984760,
+      "name": "milind-soni/tiptour-macos",
+      "stars": 778
+    },
+    {
+      "id": 1375482713,
+      "name": "logicrw/awesome-jev-projects",
+      "stars": 754
+    },
+    {
+      "id": 1378018272,
+      "name": "datawhalechina/jev-cookbook",
+      "stars": 739
+    },
+    {
+      "id": 1373665161,
+      "name": "devagrawal09/jev-review",
+      "stars": 710
+    },
+    {
+      "id": 1377820977,
+      "name": "wuyoscar/jev-skill",
+      "stars": 693
+    },
+    {
+      "id": 1373617155,
+      "name": "gargpratyush/jev-router",
+      "stars": 690
+    },
+    {
+      "id": 1375675343,
+      "name": "featherless-ai/simple-jev",
+      "stars": 666
+    },
+    {
+      "id": 1179222510,
+      "name": "AgentiLoop/Agent",
+      "stars": 663
+    },
+    {
+      "id": 1376169754,
+      "name": "Sac-Y/Jev-cu",
+      "stars": 635
+    },
+    {
+      "id": 1374058281,
+      "name": "AbdelStark/awesome-typesafe-jev",
+      "stars": 624
+    },
+    {
+      "id": 1432164199,
+      "name": "OmniJev/Flide",
+      "stars": 622
+    },
+    {
+      "id": 1383983311,
+      "name": "anteloc/ldraw-nova",
+      "stars": 617
+    },
+    {
+      "id": 1377938409,
+      "name": "rmalde/minecraft-agent",
+      "stars": 616
+    },
+    {
+      "id": 1373837418,
+      "name": "jkudish/jev-mcp",
+      "stars": 608
+    },
+    {
+      "id": 1375694187,
+      "name": "cobanov/awesome-jev",
+      "stars": 605
+    },
+    {
+      "id": 1377884826,
+      "name": "taeold/djev-run",
+      "stars": 588
+    },
+    {
+      "id": 1374858514,
+      "name": "superagents-lab/jev-search",
+      "stars": 569
+    },
+    {
+      "id": 1377427328,
+      "name": "jerryjliu/docjev",
+      "stars": 567
+    },
+    {
+      "id": 1379617146,
+      "name": "jev-chat/jev-chat-jarvis-mac",
+      "stars": 554
+    },
+    {
+      "id": 1377399471,
+      "name": "v-modal/awesome-jev-tools",
+      "stars": 538
+    },
+    {
+      "id": 1379401527,
+      "name": "TianyuCodings/JevHarness",
+      "stars": 533
+    },
+    {
+      "id": 1377468874,
+      "name": "walidboulanouar/awesome-jev-use-cases",
+      "stars": 528
+    },
+    {
+      "id": 1376004275,
+      "name": "kyotofin/tax-doc-classifier",
+      "stars": 522
+    },
+    {
+      "id": 1377047791,
+      "name": "Yinsongxu/LLM2Jev",
+      "stars": 501
+    },
+    {
+      "id": 1394871993,
+      "name": "PostHog/jeeves",
+      "stars": 478
+    },
+    {
+      "id": 1375641268,
+      "name": "BillionsBobby/JevRouter",
+      "stars": 474
+    },
+    {
+      "id": 1372537050,
+      "name": "fhshaik/typesafe-mario",
+      "stars": 467
+    },
+    {
+      "id": 1378738225,
+      "name": "Zefan-Cai/Open-Jev",
+      "stars": 458
+    },
+    {
+      "id": 1184844109,
+      "name": "notque/vexjoy-agent",
+      "stars": 455
+    },
+    {
+      "id": 1375039364,
+      "name": "OmniJev/awesome-jev-gallery",
+      "stars": 453
+    },
+    {
+      "id": 1383354153,
+      "name": "mohit67890/imajev",
+      "stars": 446
+    },
+    {
+      "id": 1375142045,
+      "name": "moritzkremb/jev-voice-browser",
+      "stars": 438
+    },
+    {
+      "id": 1400902478,
+      "name": "qbeka/jev-job-search",
+      "stars": 421
+    },
+    {
+      "id": 1375172727,
+      "name": "dabit3/jev-experiments",
+      "stars": 416
+    },
+    {
+      "id": 1328238153,
+      "name": "typesafe-ai/system-one-adapter-python",
+      "stars": 410
+    },
+    {
+      "id": 1382409238,
+      "name": "codejunkie99/keel",
+      "stars": 390
+    },
+    {
+      "id": 1374967555,
+      "name": "jkudish/jev-browser",
+      "stars": 385
+    },
+    {
+      "id": 1380116460,
+      "name": "malevrigns/agent-jev",
+      "stars": 378
+    },
+    {
+      "id": 1373977947,
+      "name": "itsmostafa/system-one-connector",
+      "stars": 368
+    },
+    {
+      "id": 1476758213,
+      "name": "QwenAudio/Qwen-Audio-Jev",
+      "stars": 356
+    },
+    {
+      "id": 1377868587,
+      "name": "FBddcz/embodied-jev",
+      "stars": 346
+    },
+    {
+      "id": 1375922101,
+      "name": "wh000wh000/awesome-jev-live",
+      "stars": 346
+    },
+    {
+      "id": 1387780207,
+      "name": "imikerussell/beebots",
+      "stars": 342
+    },
+    {
+      "id": 1374829176,
+      "name": "hr98w/jev-visual",
+      "stars": 339
+    },
+    {
+      "id": 1376284519,
+      "name": "vinilana/jev-gateway",
+      "stars": 327
+    },
+    {
+      "id": 1376631227,
+      "name": "logan-markewich/jeff",
+      "stars": 323
+    },
+    {
+      "id": 1376627816,
+      "name": "sutro-sh/jev-align",
+      "stars": 323
+    },
+    {
+      "id": 1357590729,
+      "name": "typesafe-ai/typesafe-sdk-python",
+      "stars": 323
+    },
+    {
+      "id": 1405407365,
+      "name": "jiwidi/jiwo",
+      "stars": 322
+    },
+    {
+      "id": 1377115777,
+      "name": "Heman10x-NGU/openJev-verdict-2.0",
+      "stars": 307
+    },
+    {
+      "id": 1435182063,
+      "name": "OmniAI-Lab-CUHKSZ/REAL_JEV",
+      "stars": 307
+    },
+    {
+      "id": 1373629346,
+      "name": "RomanSlack/jev-drone",
+      "stars": 307
+    },
+    {
+      "id": 1377956199,
+      "name": "libingzheren/Jev-Mem",
+      "stars": 303
+    },
+    {
+      "id": 1377857628,
+      "name": "MiaoWuNYA/rikkahub-sillytavern-android",
+      "stars": 302
+    },
+    {
+      "id": 1357635350,
+      "name": "typesafe-ai/typesafe-sdk-js",
+      "stars": 290
+    },
+    {
+      "id": 1376488581,
+      "name": "flaviomartil/herdr-jev",
+      "stars": 286
+    },
+    {
+      "id": 1374800096,
+      "name": "kitze/skillbox",
+      "stars": 286
+    },
+    {
+      "id": 1391197420,
+      "name": "disler/ten-levels-of-jev",
+      "stars": 280
+    },
+    {
+      "id": 1383937741,
+      "name": "togethercomputer/tev1",
+      "stars": 280
+    },
+    {
+      "id": 1377916761,
+      "name": "Devin-AXIS/jev-dsh-decision",
+      "stars": 276
+    },
+    {
+      "id": 1373978991,
+      "name": "NiazMorshed2007/jev-review",
+      "stars": 264
+    },
+    {
+      "id": 1452435546,
+      "name": "native-bond-lab/Jev-Interaction",
+      "stars": 252
+    },
+    {
+      "id": 1375815381,
+      "name": "Amal-David/awesome-jev",
+      "stars": 249
+    },
+    {
+      "id": 1376303804,
+      "name": "socai-io/jev-social",
+      "stars": 248
+    },
+    {
+      "id": 1380873040,
+      "name": "yibie/jev-engineering-zh",
+      "stars": 248
+    },
+    {
+      "id": 1383309982,
+      "name": "Sheltercosmo/jev4pg",
+      "stars": 246
+    },
+    {
+      "id": 1377680623,
+      "name": "brainstormity/Jev-X-Sentiment-Analysis",
+      "stars": 243
+    },
+    {
+      "id": 1374676481,
+      "name": "standardagents/jevpilot",
+      "stars": 243
+    },
+    {
+      "id": 1374627765,
+      "name": "agent-labs-dev/fastbrowse",
+      "stars": 239
+    },
+    {
+      "id": 1038153811,
+      "name": "jmagly/aiwg",
+      "stars": 238
+    },
+    {
+      "id": 1375286981,
+      "name": "fatwang2/awesome-jev",
+      "stars": 235
+    },
+    {
+      "id": 1374733369,
+      "name": "aowang-ai/jev-trade",
+      "stars": 234
+    },
+    {
+      "id": 1374652607,
+      "name": "hellogumbo/awesome-jev",
+      "stars": 232
+    },
+    {
+      "id": 1138809556,
+      "name": "kevinbadi/hyperedit",
+      "stars": 228
+    },
+    {
+      "id": 1376081650,
+      "name": "kraayenjon/awesome-jev",
+      "stars": 213
+    },
+    {
+      "id": 890054104,
+      "name": "asukaminato0721/telegram-summary-bot",
+      "stars": 209
+    },
+    {
+      "id": 1377644325,
+      "name": "HarnessRouter/SystemOneHarness",
+      "stars": 206
+    },
+    {
+      "id": 1424658181,
+      "name": "disler/pi-durable-news-agent",
+      "stars": 199
+    },
+    {
+      "id": 1376670432,
+      "name": "ryana/jevify",
+      "stars": 199
+    },
+    {
+      "id": 1391049410,
+      "name": "luobosibing2/dsh-jev-plugin",
+      "stars": 195
+    },
+    {
+      "id": 1372296290,
+      "name": "jexp/neo4jev",
+      "stars": 194
+    },
+    {
+      "id": 1376201850,
+      "name": "valentynkit/awesome-jev-typesafe",
+      "stars": 191
+    },
+    {
+      "id": 1378054924,
+      "name": "SiliconLabAI/OpenJev",
+      "stars": 189
+    },
+    {
+      "id": 1381956661,
+      "name": "ThinkFlowLab/system1-agents",
+      "stars": 186
+    },
+    {
+      "id": 993805781,
+      "name": "juspay/neurolink",
+      "stars": 183
+    },
+    {
+      "id": 1375155214,
+      "name": "kshetrajna12/reflex",
+      "stars": 178
+    },
+    {
+      "id": 1380291359,
+      "name": "Liyucheng1997/332_lab-jev-chat",
+      "stars": 177
+    },
+    {
+      "id": 1381765937,
+      "name": "allebee/jevk5",
+      "stars": 175
+    },
+    {
+      "id": 1375299700,
+      "name": "tamaratran/jev-pruner",
+      "stars": 172
+    },
+    {
+      "id": 1372587647,
+      "name": "y0usaf/pi-jev",
+      "stars": 172
+    },
+    {
+      "id": 1375083492,
+      "name": "dbreunig/building-with-jev-skill",
+      "stars": 171
+    },
+    {
+      "id": 1398194468,
+      "name": "VectifyAI/jev-doc-search",
+      "stars": 171
+    },
+    {
+      "id": 1378060456,
+      "name": "dorkitude/webctl",
+      "stars": 168
+    },
+    {
+      "id": 1378888384,
+      "name": "kyegomez/open-jev",
+      "stars": 166
+    },
+    {
+      "id": 1376779168,
+      "name": "zwliJay/jev-forge",
+      "stars": 165
+    },
+    {
+      "id": 1387544315,
+      "name": "YUTA-fywoo/jev-gui-delegate",
+      "stars": 164
+    },
+    {
+      "id": 1374583864,
+      "name": "leepokai/jev-guard",
+      "stars": 162
+    },
+    {
+      "id": 1257744257,
+      "name": "cookiespiggy/agentic-rl",
+      "stars": 160
+    },
+    {
+      "id": 1388304414,
+      "name": "aaddrick/building-with-typesafe-jev",
+      "stars": 159
+    },
+    {
+      "id": 1376671563,
+      "name": "uehaj/sys1grep",
+      "stars": 157
+    },
+    {
+      "id": 1374059973,
+      "name": "Dicklesworthstone/skillranker",
+      "stars": 154
+    },
+    {
+      "id": 1381271129,
+      "name": "Shanghua-Gao/RSI-Jev",
+      "stars": 153
+    },
+    {
+      "id": 1379917275,
+      "name": "CTNicholas/jev-workflow-builder",
+      "stars": 152
+    },
+    {
+      "id": 1376570509,
+      "name": "egma-ai/jev-code-reviewer",
+      "stars": 152
+    },
+    {
+      "id": 1377029403,
+      "name": "cobusgreyling/Jev",
+      "stars": 145
+    },
+    {
+      "id": 1376978038,
+      "name": "mizchi/jev-lint",
+      "stars": 145
+    },
+    {
+      "id": 1387763129,
+      "name": "UditAkhourii/quicksilver",
+      "stars": 145
+    },
+    {
+      "id": 1375750028,
+      "name": "keltokhy/jgrep",
+      "stars": 142
+    },
+    {
+      "id": 1376451543,
+      "name": "kevinbadi/jev-voice",
+      "stars": 142
+    },
+    {
+      "id": 1386544905,
+      "name": "christianmat/jev-pokemon",
+      "stars": 139
+    },
+    {
+      "id": 1373227372,
+      "name": "Ying-Kai-Liao/jev-browser",
+      "stars": 139
+    },
+    {
+      "id": 1374026169,
+      "name": "daseinlabs/open-jev",
+      "stars": 138
+    },
+    {
+      "id": 1378287407,
+      "name": "Promethe-us/awesome-jev",
+      "stars": 138
+    },
+    {
+      "id": 1377674687,
+      "name": "sdras/jev-webmcp-extension",
+      "stars": 138
+    },
+    {
+      "id": 1366680224,
+      "name": "qkal/Canny",
+      "stars": 137
+    },
+    {
+      "id": 1380219642,
+      "name": "peterfriese/system-one-foundation-models",
+      "stars": 136
+    },
+    {
+      "id": 1380877128,
+      "name": "henryklunaris/hey-jev",
+      "stars": 135
+    },
+    {
+      "id": 1377227263,
+      "name": "savka777/jev-use",
+      "stars": 135
+    },
+    {
+      "id": 1380917386,
+      "name": "apolinario/decision-index",
+      "stars": 133
+    },
+    {
+      "id": 1379783258,
+      "name": "Futureppo/typesafe_register",
+      "stars": 131
+    },
+    {
+      "id": 1378726612,
+      "name": "openlayer-ai/jevals",
+      "stars": 128
+    },
+    {
+      "id": 1376436152,
+      "name": "w3cj/jev-chat",
+      "stars": 128
+    },
+    {
+      "id": 1377049125,
+      "name": "NanmiCoder/jev-arena",
+      "stars": 127
+    },
+    {
+      "id": 1380762959,
+      "name": "kydlikebtc/awesome-jev",
+      "stars": 126
+    },
+    {
+      "id": 1387781216,
+      "name": "lawrence3699/jev-style",
+      "stars": 126
+    },
+    {
+      "id": 1408565264,
+      "name": "rehan-remade/open-annie",
+      "stars": 126
+    },
+    {
+      "id": 1374235614,
+      "name": "nidhi-singh02/agent-router",
+      "stars": 125
+    },
+    {
+      "id": 1416658094,
+      "name": "slavabars/decision-cascade",
+      "stars": 123
+    },
+    {
+      "id": 1374853179,
+      "name": "Heman10x-NGU/Verdict-open-jev",
+      "stars": 121
+    },
+    {
+      "id": 1376243548,
+      "name": "AppitStudio/awesome-jev",
+      "stars": 120
+    },
+    {
+      "id": 1374632146,
+      "name": "devagrawal09/stanley-code",
+      "stars": 120
+    },
+    {
+      "id": 1380653730,
+      "name": "mmastrac/djev",
+      "stars": 120
+    },
+    {
+      "id": 1375573671,
+      "name": "mrnugget/jev-shell-history",
+      "stars": 120
+    },
+    {
+      "id": 1374340897,
+      "name": "ChetasLua/jevmeter",
+      "stars": 119
+    },
+    {
+      "id": 1377737136,
+      "name": "nassim-arifette/jevgrep",
+      "stars": 119
+    },
+    {
+      "id": 1379915055,
+      "name": "virajbhartiya/laya-vs-jev",
+      "stars": 119
+    },
+    {
+      "id": 1375477393,
+      "name": "AkashPriyadarshii/jev-curate",
+      "stars": 118
+    },
+    {
+      "id": 1375098261,
+      "name": "deepanwadhwa/OpenDecision",
+      "stars": 118
+    },
+    {
+      "id": 1023118829,
+      "name": "BingoWon/apple-rag-mcp",
+      "stars": 117
+    },
+    {
+      "id": 1374575487,
+      "name": "danielgshea/jev-as-a-judge",
+      "stars": 117
+    },
+    {
+      "id": 1389866156,
+      "name": "marcreichel/laya-php",
+      "stars": 116
+    },
+    {
+      "id": 1365180956,
+      "name": "visitworld123/Awesome-Robot-Use-Agent",
+      "stars": 116
+    },
+    {
+      "id": 1373968205,
+      "name": "vinilana/jev-eval-agent",
+      "stars": 114
+    },
+    {
+      "id": 1382790500,
+      "name": "1Panel-dev/laya-server",
+      "stars": 113
+    },
+    {
+      "id": 1377417831,
+      "name": "fazlerocks/jevmail",
+      "stars": 113
+    },
+    {
+      "id": 672323348,
+      "name": "timrogers/formanator",
+      "stars": 111
+    },
+    {
+      "id": 1375878661,
+      "name": "AkashPriyadarshii/jev-seo",
+      "stars": 110
+    },
+    {
+      "id": 1373650485,
+      "name": "pithings/advocaat",
+      "stars": 109
+    },
+    {
+      "id": 1382156557,
+      "name": "arimanyus/warrenduffer",
+      "stars": 108
+    },
+    {
+      "id": 1373162520,
+      "name": "ellipsis-dev/blink",
+      "stars": 107
+    },
+    {
+      "id": 1375473949,
+      "name": "yzfly/awesome-jev-zh",
+      "stars": 100
+    },
+    {
+      "id": 1411653843,
+      "name": "YongLD/Multi-UAV-JEV",
+      "stars": 98
+    },
+    {
+      "id": 1381544687,
+      "name": "alexei-led/claude-router",
+      "stars": 97
+    },
+    {
+      "id": 1379608059,
+      "name": "tomerglick57/Jevstiller",
+      "stars": 95
+    },
+    {
+      "id": 1374300570,
+      "name": "AboveColin/HA-Jev",
+      "stars": 93
+    },
+    {
+      "id": 1377893932,
+      "name": "PerryLink/jevcore",
+      "stars": 93
+    },
+    {
+      "id": 1377697899,
+      "name": "andyrewlee/awesome-system-one",
+      "stars": 89
+    },
+    {
+      "id": 1382097323,
+      "name": "ruyianry/JevGym",
+      "stars": 89
+    },
+    {
+      "id": 1373411598,
+      "name": "sharziki/semdecide",
+      "stars": 89
+    },
+    {
+      "id": 1377012125,
+      "name": "shitianfang/jev-use",
+      "stars": 89
+    },
+    {
+      "id": 1377507017,
+      "name": "Dimweaker/jev-libero",
+      "stars": 88
+    },
+    {
+      "id": 1409930978,
+      "name": "Oqura-ai/optim-jev",
+      "stars": 88
+    },
+    {
+      "id": 1375410950,
+      "name": "ikermoel/open-alternative-jev",
+      "stars": 83
+    },
+    {
+      "id": 1398101736,
+      "name": "BudEcosystem/Bud-Decision-Studio",
+      "stars": 82
+    },
+    {
+      "id": 1374259561,
+      "name": "bnsd55/jevmlx",
+      "stars": 79
+    },
+    {
+      "id": 1375761817,
+      "name": "hyperspaceai/jevcache",
+      "stars": 79
+    },
+    {
+      "id": 1376720831,
+      "name": "yikangy873-gif/jev-desktop",
+      "stars": 79
+    },
+    {
+      "id": 1382518952,
+      "name": "bladedevoff/stuntd",
+      "stars": 77
+    },
+    {
+      "id": 1373184607,
+      "name": "kikoncuo/jevfire",
+      "stars": 77
+    },
+    {
+      "id": 1382217118,
+      "name": "alanhuangyoo/OpenJev",
+      "stars": 76
+    },
+    {
+      "id": 1400272965,
+      "name": "kouhxp/gutsy",
+      "stars": 75
+    },
+    {
+      "id": 1373904888,
+      "name": "TheoOliveira/pi-jev",
+      "stars": 75
+    },
+    {
+      "id": 1377927974,
+      "name": "BeatAPI/awesome-jev",
+      "stars": 74
+    },
+    {
+      "id": 1380800457,
+      "name": "buer2233/jev-ui-test",
+      "stars": 74
+    },
+    {
+      "id": 1375059982,
+      "name": "OmniJev/PlayJev",
+      "stars": 74
+    },
+    {
+      "id": 1382347514,
+      "name": "chuloontop4-code/jev-instance-review",
+      "stars": 70
+    },
+    {
+      "id": 1379859926,
+      "name": "andududu/jeview",
+      "stars": 69
+    },
+    {
+      "id": 1378149911,
+      "name": "chenmingtang830/jevgraph",
+      "stars": 69
+    },
+    {
+      "id": 1379630826,
+      "name": "mattt/AnyDecisionModel",
+      "stars": 67
+    },
+    {
+      "id": 1377328381,
+      "name": "FrancoisChastel/jev-code",
+      "stars": 63
+    },
+    {
+      "id": 1262078510,
+      "name": "777genius/social-monitor",
+      "stars": 61
+    },
+    {
+      "id": 1147695618,
+      "name": "L123121/Vue3_WUT_RAG",
+      "stars": 60
+    },
+    {
+      "id": 1383351011,
+      "name": "bodepudimuneendra-netizen/ConsciousDB",
+      "stars": 59
+    },
+    {
+      "id": 1406537490,
+      "name": "tsale/jevline",
+      "stars": 57
+    },
+    {
+      "id": 1420650444,
+      "name": "DeepAleph/jevreel",
+      "stars": 56
+    },
+    {
+      "id": 1375012405,
+      "name": "altryne/jevify",
+      "stars": 54
+    },
+    {
+      "id": 1375279784,
+      "name": "tacticocc/Jevbridge",
+      "stars": 53
+    },
+    {
+      "id": 1377249589,
+      "name": "intikhab49/open-jev-typed-decision-engine",
+      "stars": 52
+    },
+    {
+      "id": 1377701354,
+      "name": "jkrup/jeveryword",
+      "stars": 51
+    },
+    {
+      "id": 1373742699,
+      "name": "shiftynick/jev-axi",
+      "stars": 51
+    },
+    {
+      "id": 1376891056,
+      "name": "shaharia-lab/jev-cli",
+      "stars": 50
+    },
+    {
+      "id": 1382646102,
+      "name": "Eliot5566/paper-radar",
+      "stars": 49
+    },
+    {
+      "id": 1378103767,
+      "name": "yzfly/edgejev",
+      "stars": 49
+    },
+    {
+      "id": 1407870562,
+      "name": "Jev-Engineering/cookbook",
+      "stars": 48
+    },
+    {
+      "id": 1383527767,
+      "name": "mattn/go-jev",
+      "stars": 47
+    },
+    {
+      "id": 1381127385,
+      "name": "TypeSafeAI/jev-harness",
+      "stars": 47
+    },
+    {
+      "id": 1376447184,
+      "name": "chy4pro/jev-for-chrome",
+      "stars": 46
+    },
+    {
+      "id": 1386322697,
+      "name": "grandamenium/jev-anything",
+      "stars": 45
+    },
+    {
+      "id": 1129883651,
+      "name": "Ordo-Engine/Ordo",
+      "stars": 45
+    },
+    {
+      "id": 1420335009,
+      "name": "caiweihan/jev-account-filter",
+      "stars": 44
+    },
+    {
+      "id": 1378822793,
+      "name": "ronadin2002/jev-cua",
+      "stars": 42
+    },
+    {
+      "id": 1376809003,
+      "name": "everyinfra/jev-radar",
+      "stars": 41
+    },
+    {
+      "id": 1375874218,
+      "name": "AkashPriyadarshii/jev-superpowers",
+      "stars": 40
+    },
+    {
+      "id": 1466242087,
+      "name": "gogoymh/git-ontology-agent",
+      "stars": 40
+    },
+    {
+      "id": 1399243662,
+      "name": "mertkayacs/jevalt",
+      "stars": 40
+    },
+    {
+      "id": 1377009676,
+      "name": "nexibeo/jev-cookbook",
+      "stars": 40
+    },
+    {
+      "id": 1213316537,
+      "name": "typesafe-ai/daggerverse",
+      "stars": 40
+    },
+    {
+      "id": 1382412277,
+      "name": "bcharleson/jev-gtm-cookbook",
+      "stars": 39
+    },
+    {
+      "id": 1379340735,
+      "name": "mizchi/jev-test-filter",
+      "stars": 38
+    },
+    {
+      "id": 1380929128,
+      "name": "agencyenterprise/jev-recipes",
+      "stars": 37
+    },
+    {
+      "id": 1375719666,
+      "name": "AlbionaHoti/refgarden",
+      "stars": 37
+    },
+    {
+      "id": 1409828070,
+      "name": "MorDavid/NucleiSniper",
+      "stars": 37
+    },
+    {
+      "id": 1377498598,
+      "name": "keltokhy/jsort",
+      "stars": 31
+    },
+    {
+      "id": 1373411556,
+      "name": "blakestone-x/jev-mcp",
+      "stars": 25
+    },
+    {
+      "id": 1393951114,
+      "name": "typesafe-ai/WorkflowEvals",
+      "stars": 25
+    },
+    {
+      "id": 1466869422,
+      "name": "awesamarth/jevdrive",
+      "stars": 24
+    },
+    {
+      "id": 1375554513,
+      "name": "MrJev/awesome-jev",
+      "stars": 22
+    },
+    {
+      "id": 1382496639,
+      "name": "typesafe-ai/n8n-nodes-typesafe-ai",
+      "stars": 19
+    },
+    {
+      "id": 1392559157,
+      "name": "vicfei/awesome-jev-prompts",
+      "stars": 19
+    },
+    {
+      "id": 1413337306,
+      "name": "monotykamary/reflex",
+      "stars": 18
+    },
+    {
+      "id": 1406297412,
+      "name": "typesafe-ai/typesafe-public-examples",
+      "stars": 17
+    },
+    {
+      "id": 1375225128,
+      "name": "AntonioCoppe/jev-harness",
+      "stars": 15
+    },
+    {
+      "id": 1375643526,
+      "name": "daftAI2026/awesome-jev",
+      "stars": 14
+    },
+    {
+      "id": 1391429323,
+      "name": "caiovicentino/jev-risk-check-provider",
+      "stars": 12
+    },
+    {
+      "id": 1388323659,
+      "name": "assistant-ui/jevia",
+      "stars": 11
+    },
+    {
+      "id": 1375856142,
+      "name": "pCwOrM/werr",
+      "stars": 11
+    },
+    {
+      "id": 1379858275,
+      "name": "kataras/jev",
+      "stars": 8
+    },
+    {
+      "id": 1374972755,
+      "name": "Vicente-MD/jev-resilience",
+      "stars": 8
+    },
+    {
+      "id": 1149631181,
+      "name": "dante4rt/x-auto-tweet",
+      "stars": 7
+    },
+    {
+      "id": 1376841353,
+      "name": "funkadelic/ha-gutcheck",
+      "stars": 7
+    },
+    {
+      "id": 1377755927,
+      "name": "Jev-Engineering/TypeWright",
+      "stars": 7
+    },
+    {
+      "id": 1387956497,
+      "name": "qualixar/decision-layer",
+      "stars": 7
+    },
+    {
+      "id": 1393320047,
+      "name": "aakashg/ai-pm-job-radar",
+      "stars": 4
+    },
+    {
+      "id": 1385201282,
+      "name": "bydeng01/scientific-decision-eval",
+      "stars": 4
+    },
+    {
+      "id": 1379949991,
+      "name": "HaoxiangXia/fork-cast",
+      "stars": 4
+    },
+    {
+      "id": 1390289994,
+      "name": "MarcelRoozekrans/Minos.NET",
+      "stars": 4
+    },
+    {
+      "id": 1378717659,
+      "name": "sirkirby/routr",
+      "stars": 4
+    },
+    {
+      "id": 1377652548,
+      "name": "zurfyx/jev-browser-skill",
+      "stars": 4
+    },
+    {
+      "id": 1407840786,
+      "name": "Alrz7/Clonopher",
+      "stars": 3
+    },
+    {
+      "id": 1377219925,
+      "name": "coo-quack/jev-pii-checker",
+      "stars": 3
+    },
+    {
+      "id": 1432898615,
+      "name": "coo-quack/vigilant-heron",
+      "stars": 3
+    },
+    {
+      "id": 1357192738,
+      "name": "duyet/aidr",
+      "stars": 3
+    },
+    {
+      "id": 1500503138,
+      "name": "Khalil-Alturk/mbc2",
+      "stars": 3
+    },
+    {
+      "id": 1390327496,
+      "name": "MojoAI-King/jev-paper-trader",
+      "stars": 3
+    },
+    {
+      "id": 1378285570,
+      "name": "OliverRhyme/jev-pilot",
+      "stars": 3
+    },
+    {
+      "id": 1377965734,
+      "name": "RadRebelSam/awesome-jev",
+      "stars": 3
+    },
+    {
+      "id": 1379563531,
+      "name": "yamadashy/jev-labeler-action",
+      "stars": 3
+    },
+    {
+      "id": 1148209477,
+      "name": "Bitcoindefi/agentic-city",
+      "stars": 2
+    },
+    {
+      "id": 1399087035,
+      "name": "hdjekuue/awesome-jev",
+      "stars": 2
+    },
+    {
+      "id": 1376721270,
+      "name": "imrishit98/jev.aitools.fyi",
+      "stars": 2
+    },
+    {
+      "id": 1456721698,
+      "name": "ms1963/Mercury-Agent-featuring-Jev",
+      "stars": 2
+    },
+    {
+      "id": 1375511856,
+      "name": "Tatuck/jev-boe-demo",
+      "stars": 2
+    },
+    {
+      "id": 807302606,
+      "name": "typesafe-ai/typesafe-ai.github.io",
+      "stars": 2
+    },
+    {
+      "id": 1462331088,
+      "name": "xenstar/second-judge",
+      "stars": 2
+    },
+    {
+      "id": 1402994815,
+      "name": "zhuyansen/awesome-typesafe-jev",
+      "stars": 2
+    },
+    {
+      "id": 1451915392,
+      "name": "bhuvighosh3/AssetOpsBench-watcher",
+      "stars": 1
+    },
+    {
+      "id": 1379572466,
+      "name": "cocodedk/jev-bench",
+      "stars": 1
+    },
+    {
+      "id": 1425238515,
+      "name": "ElyasEbrahim/pgdocket",
+      "stars": 1
+    },
+    {
+      "id": 1421186833,
+      "name": "es11225599/systemone-mcp",
+      "stars": 1
+    },
+    {
+      "id": 1483080683,
+      "name": "eyeoverthink/fraymus-logic-agent",
+      "stars": 1
+    },
+    {
+      "id": 1388515012,
+      "name": "Jev-Engineering/layev",
+      "stars": 1
+    },
+    {
+      "id": 1379653251,
+      "name": "jev-merge-queue-lab/jev-dev-harness",
+      "stars": 1
+    },
+    {
+      "id": 1386388543,
+      "name": "nocoo/falcon",
+      "stars": 1
+    },
+    {
+      "id": 1379668824,
+      "name": "Omrigotlieb/awesome-jev",
+      "stars": 1
+    },
+    {
+      "id": 1375753984,
+      "name": "ozers/jevsome-projects",
+      "stars": 1
+    },
+    {
+      "id": 1413079282,
+      "name": "putraridho/jev-switch",
+      "stars": 1
+    },
+    {
+      "id": 1374727942,
+      "name": "rhc98/awesome-jev",
+      "stars": 1
+    },
+    {
+      "id": 1497072595,
+      "name": "Siim/superdive",
+      "stars": 1
+    },
+    {
+      "id": 1386469560,
+      "name": "TiagoSantos16/jev-code-reviewer",
+      "stars": 1
+    },
+    {
+      "id": 1460789741,
+      "name": "urzuahq/decision-agent-kit",
+      "stars": 1
+    },
+    {
+      "id": 1423562572,
+      "name": "victorgomezadapty/radar-30x",
+      "stars": 1
+    },
+    {
+      "id": 1497485044,
+      "name": "w2112515/skydive-open",
+      "stars": 1
+    },
+    {
+      "id": 1502508743,
+      "name": "xenstar/ego-decision",
+      "stars": 1
+    },
+    {
+      "id": 1468197353,
+      "name": "yiminghub2024/jev-duo-agent",
+      "stars": 1
+    },
+    {
+      "id": 1396637359,
+      "name": "zachshallbetter/claude-jev",
+      "stars": 1
+    },
+    {
+      "id": 1486765497,
+      "name": "ACs-del/jev-mcp-starter",
+      "stars": 0
+    },
+    {
+      "id": 1380089598,
+      "name": "ak--47/ak-jev",
+      "stars": 0
+    },
+    {
+      "id": 1378841334,
+      "name": "Alberto-Codes/judgevet",
+      "stars": 0
+    },
+    {
+      "id": 1376703644,
+      "name": "amapara27/jev-pilot",
+      "stars": 0
+    },
+    {
+      "id": 1391880866,
+      "name": "anishthite/jev-experiments",
+      "stars": 0
+    },
+    {
+      "id": 1441709195,
+      "name": "Aporiza/jev-chat-windows",
+      "stars": 0
+    },
+    {
+      "id": 1499563664,
+      "name": "AzizMuminov/open-skydive",
+      "stars": 0
+    },
+    {
+      "id": 1400355874,
+      "name": "backdrop-contrib/ai_provider_typesafeai",
+      "stars": 0
+    },
+    {
+      "id": 1502631744,
+      "name": "bcharleson/jev-marketing-playbook",
+      "stars": 0
+    },
+    {
+      "id": 1405886794,
+      "name": "bitbrew-dev/jevwise",
+      "stars": 0
+    },
+    {
+      "id": 1432777631,
+      "name": "blakestone-x/buildornot",
+      "stars": 0
+    },
+    {
+      "id": 1436570752,
+      "name": "bomliu/decision-drift",
+      "stars": 0
+    },
+    {
+      "id": 1493807125,
+      "name": "boredom1234/der-jev",
+      "stars": 0
+    },
+    {
+      "id": 1384357297,
+      "name": "brunogpj/jarvis-ai-os",
+      "stars": 0
+    },
+    {
+      "id": 1501391949,
+      "name": "chauvoluuhuong/jev-classify-poc",
+      "stars": 0
+    },
+    {
+      "id": 1479422102,
+      "name": "civic-tech-pioneer/system-one",
+      "stars": 0
+    },
+    {
+      "id": 1502482958,
+      "name": "clairehucodes/saber",
+      "stars": 0
+    },
+    {
+      "id": 1502485961,
+      "name": "clairehucodes/saber-duel",
+      "stars": 0
+    },
+    {
+      "id": 1502723570,
+      "name": "CopperConsulting/Jev-MCP",
+      "stars": 0
+    },
+    {
+      "id": 1502478790,
+      "name": "copyleftdev/gavel",
+      "stars": 0
+    },
+    {
+      "id": 1375338558,
+      "name": "david1gp/jev",
+      "stars": 0
+    },
+    {
+      "id": 1502353390,
+      "name": "DeluxeRaph/llm-routing-lab",
+      "stars": 0
+    },
+    {
+      "id": 1502505986,
+      "name": "devanshupathak9/orderdesk",
+      "stars": 0
+    },
+    {
+      "id": 1422542917,
+      "name": "doggy8088/s1-studio",
+      "stars": 0
+    },
+    {
+      "id": 1376547126,
+      "name": "duketopceo/wisp",
+      "stars": 0
+    },
+    {
+      "id": 1494614040,
+      "name": "Emasoft/jev-auto-allow",
+      "stars": 0
+    },
+    {
+      "id": 1433319681,
+      "name": "fmegahed/decisions-space",
+      "stars": 0
+    },
+    {
+      "id": 1492621407,
+      "name": "HakanKoco/jev-sayfa-kurucu",
+      "stars": 0
+    },
+    {
+      "id": 1445485766,
+      "name": "HappyHackingSpace/jev",
+      "stars": 0
+    },
+    {
+      "id": 1465408001,
+      "name": "in0ho1no/sphinx-revealjs-mascot-jev",
+      "stars": 0
+    },
+    {
+      "id": 1405006093,
+      "name": "JaeHyun-Cha-00/Jev_Crypto_Trading",
+      "stars": 0
+    },
+    {
+      "id": 1411884385,
+      "name": "jeppevammenkristensen/jev-runner",
+      "stars": 0
+    },
+    {
+      "id": 1375232930,
+      "name": "JustinRoderick/jev-test",
+      "stars": 0
+    },
+    {
+      "id": 1403788152,
+      "name": "Kandarp-Joshi-007/did-they-answer",
+      "stars": 0
+    },
+    {
+      "id": 1377197690,
+      "name": "kangshifu1/jev-skills-market",
+      "stars": 0
+    },
+    {
+      "id": 1378370492,
+      "name": "keepwonder/jev-hub",
+      "stars": 0
+    },
+    {
+      "id": 1500960549,
+      "name": "kotikkonstantin/jev-hybrid-search-benchmark",
+      "stars": 0
+    },
+    {
+      "id": 1435915835,
+      "name": "lesderid/maddy-jev-filter",
+      "stars": 0
+    },
+    {
+      "id": 1502020503,
+      "name": "li95-crypto/jev-bendi-moxing-ban",
+      "stars": 0
+    },
+    {
+      "id": 1501920209,
+      "name": "li95-crypto/jev-goutoujuns-baodian",
+      "stars": 0
+    },
+    {
+      "id": 1460904262,
+      "name": "mbergo/jev-cvs",
+      "stars": 0
+    },
+    {
+      "id": 1495836999,
+      "name": "mculp/orca-usage-governor",
+      "stars": 0
+    },
+    {
+      "id": 1480703647,
+      "name": "metalurg77/jev-nba-picks",
+      "stars": 0
+    },
+    {
+      "id": 1455583751,
+      "name": "metalurg77/jev-tennis-picks",
+      "stars": 0
+    },
+    {
+      "id": 1502009239,
+      "name": "MinjaeKIM753/jev-private",
+      "stars": 0
+    },
+    {
+      "id": 1411160016,
+      "name": "moeum-apps/jev-novel-style-check",
+      "stars": 0
+    },
+    {
+      "id": 1382508009,
+      "name": "moruku36/jev-learning-quest",
+      "stars": 0
+    },
+    {
+      "id": 1502372245,
+      "name": "Mr-yums/n8n-email-triage",
+      "stars": 0
+    },
+    {
+      "id": 1384455427,
+      "name": "neurogabo/jev-arena",
+      "stars": 0
+    },
+    {
+      "id": 1375675559,
+      "name": "Oaklight/krino",
+      "stars": 0
+    },
+    {
+      "id": 1405118664,
+      "name": "obekt/obekt-terminal",
+      "stars": 0
+    },
+    {
+      "id": 1481122386,
+      "name": "ooo07q/jev-plugins",
+      "stars": 0
+    },
+    {
+      "id": 1502550842,
+      "name": "openCoreEMR/hermes-snap-judge",
+      "stars": 0
+    },
+    {
+      "id": 1454615169,
+      "name": "Piotr-Adamm/pi-out-classify",
+      "stars": 0
+    },
+    {
+      "id": 1501861435,
+      "name": "prjla35/policy_checker",
+      "stars": 0
+    },
+    {
+      "id": 1438768116,
+      "name": "rajkundalia/expense-approval-using-jev",
+      "stars": 0
+    },
+    {
+      "id": 1402689902,
+      "name": "Rao-Aditya-127/jev-collusion-monitor",
+      "stars": 0
+    },
+    {
+      "id": 1502818913,
+      "name": "RickTorresJr/jev-detect-ai",
+      "stars": 0
+    },
+    {
+      "id": 1384985441,
+      "name": "rockomatthews/jev-dashboard",
+      "stars": 0
+    },
+    {
+      "id": 1461019764,
+      "name": "Sage823/jev-confidence-study",
+      "stars": 0
+    },
+    {
+      "id": 1397651780,
+      "name": "SankalpKrish/Jev-Loan-Approval",
+      "stars": 0
+    },
+    {
+      "id": 1502817312,
+      "name": "sho-inoue06/jev_try_sho_firstime",
+      "stars": 0
+    },
+    {
+      "id": 1396814761,
+      "name": "slumpsod/jev-harness",
+      "stars": 0
+    },
+    {
+      "id": 1380903685,
+      "name": "Sweet-Butters/korea-ai-contest-tracker",
+      "stars": 0
+    },
+    {
+      "id": 1380738641,
+      "name": "synthet/jev-mcp",
+      "stars": 0
+    },
+    {
+      "id": 1337877938,
+      "name": "TheJShaner/scan-before-pull",
+      "stars": 0
+    },
+    {
+      "id": 1388765630,
+      "name": "THEROCKSSS/awesome-jev",
+      "stars": 0
+    },
+    {
+      "id": 1502704370,
+      "name": "thisisshifat/CS5079-Evaluating-Decision-Models-for-AI-Agents",
+      "stars": 0
+    },
+    {
+      "id": 1501949019,
+      "name": "TommDaniel/colmeia-ai-agents",
+      "stars": 0
+    },
+    {
+      "id": 1500382997,
+      "name": "trakflow/pi-wezterm",
+      "stars": 0
+    },
+    {
+      "id": 1492020969,
+      "name": "typesafe-ai/cooksafe-js",
+      "stars": 0
+    },
+    {
+      "id": 1405226190,
+      "name": "unbraind/pm-jev",
+      "stars": 0
+    },
+    {
+      "id": 1493318218,
+      "name": "WiggidyW/diverge-jev-unofficial",
+      "stars": 0
+    },
+    {
+      "id": 1430457251,
+      "name": "willificent/calibrated-janitor",
+      "stars": 0
+    },
+    {
+      "id": 1493266343,
+      "name": "yonhon/detour-test",
+      "stars": 0
+    },
+    {
+      "id": 1378163558,
+      "name": "ZeroX-01/jev-atlas",
+      "stars": 0
+    }
+  ]
+}
