@@ -31,7 +31,7 @@
 
 > **这是哪个 Jev？** 本站关注 [TypeSafe AI](https://typesafe.ai/) 的 **Jev / System One** 决策模型：面向软件提供结构化决策。JevHub 是独立社区目录，与 TypeSafe AI 无官方隶属关系。[了解 Jev →](https://docs.typesafe.ai/introduction)
 
-> 更新于 **2026-12-27T07:09:55Z** · **379** 个相关仓库 · **177,180** 个累计 Star
+> 更新于 **2026-12-28T08:04:33Z** · **378** 个相关仓库 · **177,228** 个累计 Star
 
 仓库 Star 包含其全部功能获得的关注，不等于 Jev 功能的热度；以下为检索范围内的结果。
 
@@ -39,7 +39,7 @@
 
 ## 🆕 今日新增
 
-本次发现 27 个新项目：[ajanm007/jevrag](https://github.com/ajanm007/jevrag)；[jangtrinh/design-os-system-one](https://github.com/jangtrinh/design-os-system-one)；[bojieli/context-shield](https://github.com/bojieli/context-shield)；[maker-KK/todo-jev](https://github.com/maker-KK/todo-jev)；[Rushab1/gr-jev](https://github.com/Rushab1/gr-jev)；[besanson/gigo-jev-probe](https://github.com/besanson/gigo-jev-probe)；[dryob/hermes-jev-context-engine](https://github.com/dryob/hermes-jev-context-engine)；[panaalexandrucristian/apana-plugin](https://github.com/panaalexandrucristian/apana-plugin)；[everettmorgan/pi-agent-review](https://github.com/everettmorgan/pi-agent-review)；[HariduttaTripathi/JEV-X](https://github.com/HariduttaTripathi/JEV-X)；[HiddenDestroyer/joprbh](https://github.com/HiddenDestroyer/joprbh)；[Jasjeet-Singh-S/JEV\_from\_scratch](https://github.com/Jasjeet-Singh-S/JEV_from_scratch)；[jcbritton23/jev-mentalbench-study](https://github.com/jcbritton23/jev-mentalbench-study)；[KiritoBloom/memory-arch](https://github.com/KiritoBloom/memory-arch)；[kundalik-dev/naukari-jev-chrome-extension](https://github.com/kundalik-dev/naukari-jev-chrome-extension)；[liuyang19900520/super-mario-jev-test](https://github.com/liuyang19900520/super-mario-jev-test)；[maccagnit/pi-jev-compact](https://github.com/maccagnit/pi-jev-compact)；[md-augustolinhares/jev-polyglot](https://github.com/md-augustolinhares/jev-polyglot)；[quinnjr/scaramucci-jev](https://github.com/quinnjr/scaramucci-jev)；[ramdhanhdy/kost-compass](https://github.com/ramdhanhdy/kost-compass)；[rishi-raj-jain/neon-ai-gateway-proxy-redaction-guardrails](https://github.com/rishi-raj-jain/neon-ai-gateway-proxy-redaction-guardrails)；[sbayer2/crowd-calibration](https://github.com/sbayer2/crowd-calibration)；[tboydar/jevai-typesafe-info-zh-tw](https://github.com/tboydar/jevai-typesafe-info-zh-tw)；[tettou771/tcxJev](https://github.com/tettou771/tcxJev)；[TokenRhythm/jev-router](https://github.com/TokenRhythm/jev-router)；[vishaljain987/jev-feedback-classifier](https://github.com/vishaljain987/jev-feedback-classifier)；[wangjomes2-del/signal-sift](https://github.com/wangjomes2-del/signal-sift)
+本次发现 24 个新项目：[romiluz13/jevmory](https://github.com/romiluz13/jevmory)；[Satpal777/jev-games](https://github.com/Satpal777/jev-games)；[xxynet/kira-ai-plugin-jev](https://github.com/xxynet/kira-ai-plugin-jev)；[AlJ95/x-vagueness-signal](https://github.com/AlJ95/x-vagueness-signal)；[brnalprn/jev-deprem](https://github.com/brnalprn/jev-deprem)；[busra-nur-yuksel/ReForest](https://github.com/busra-nur-yuksel/ReForest)；[chihyu-wang-tsmc/jev-kimi-exam](https://github.com/chihyu-wang-tsmc/jev-kimi-exam)；[Hinstein/jev-vip](https://github.com/Hinstein/jev-vip)；[jordykoppen/jev-compaction](https://github.com/jordykoppen/jev-compaction)；[kalmanbolla-nje/jev\_vs\_llm\_comment\_coding](https://github.com/kalmanbolla-nje/jev_vs_llm_comment_coding)；[maemon-noob/Krapao\_sdm\_v1](https://github.com/maemon-noob/Krapao_sdm_v1)；[maokomioko/jev-client](https://github.com/maokomioko/jev-client)；[mergekhanconcentrate/fwixod](https://github.com/mergekhanconcentrate/fwixod)；[pantos12/mailverdict](https://github.com/pantos12/mailverdict)；[Rapidshaterminal46/xqhkha](https://github.com/Rapidshaterminal46/xqhkha)；[rustybladerunner/jev-skills](https://github.com/rustybladerunner/jev-skills)；[s-hiraoku/jev-checkkit](https://github.com/s-hiraoku/jev-checkkit)；[Spirittocrack/yirkkf](https://github.com/Spirittocrack/yirkkf)；[stitchenvoysack/lzddwv](https://github.com/stitchenvoysack/lzddwv)；[trinhhaox/jev-sidecar](https://github.com/trinhhaox/jev-sidecar)；[tsangkingyiu/dsh-decision](https://github.com/tsangkingyiu/dsh-decision)；[wyattjoh/jjmap](https://github.com/wyattjoh/jjmap)；[ZepiGit/cpa-plugin-openrouter-decisions](https://github.com/ZepiGit/cpa-plugin-openrouter-decisions)；[zeroshotordie/herdr-zeroshot](https://github.com/zeroshotordie/herdr-zeroshot)
 
 <a id="github-ranking"></a>
 
@@ -49,35 +49,35 @@
 
 | 项目 | 类别 | ⭐ Stars | 一句话介绍 |
 | :-- | :-- | --: | :-- |
-| 🥇 [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 独立复现 / 研究 | **36,540** | 独立开放决策模型，提供训练与评测材料；非 TypeSafe 官方模型。 |
-| 🥈 [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 应用 / 集成 | **25,134** | 浏览器 Agent：由 Jev 选择页面操作，结合文本生成模型完成任务。 |
-| 🥉 [jaredpalmer/kev](https://github.com/jaredpalmer/kev) | 独立复现 / 研究 | **10,995** | 基于 Qwen3.5 的独立 Jev-like 决策模型，可自行训练；非官方模型。 |
-| 4 [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | 应用 / 集成 | **8,747** | 中文手机聊天助手：Jev 判断意图和风险，辅助选择回复。 |
-| 5 [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) | 开发工具 | **8,081** | Claude Code 上下文压缩插件：Jev 判断哪些工具记录仍需保留。 |
-| 6 [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | 独立复现 / 研究 | **5,052** | Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. |
-| 7 [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 开发工具 | **3,398** | Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files … |
-| 8 [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | 应用 / 集成 | **3,183** | One AI trade decision every Monad block. Jev on Kuru MON-USDC. |
-| 9 [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 官方项目 | **2,957** | 官方 Agent skills：设计和构建 System One 决策工作流。 |
-| 10 [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 资源合集 | **2,706** | 社区维护的 Jev 项目、集成与讨论索引。 |
-| 11 [TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev) | 独立复现 / 研究 | **2,626** | 独立小型复现：并行决策、动态候选与训练流程；非官方模型。 |
-| 12 [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev) | 应用 / 集成 | **1,752** | Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (co… |
-| 13 [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 独立复现 / 研究 | **1,543** | Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 m… |
-| 14 [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | 开发工具 | **1,410** | Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes… |
-| 15 [realZachi/pg-jev](https://github.com/realZachi/pg-jev) | 应用 / 集成 | **1,398** | Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe's … |
-| 16 [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike) | 独立复现 / 研究 | **1,374** | 独立 Jev-like 模型训练实验：对动态候选输出概率；非 TypeSafe 官方模型。 |
-| 17 [awlevin/typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | 应用 / 集成 | **1,341** | macOS 桌面自动化：OCR 识别屏幕，Jev 选择下一步操作。 |
-| 18 [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | 应用 / 集成 | **1,146** | Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports. |
-| 19 [receptron/laya](https://github.com/receptron/laya) | 应用 / 集成 | **1,146** | Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONN… |
-| 20 [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 资源合集 | **1,122** | A verified, community-maintained catalog of 997 open-source projects built with Jev. |
-| 21 [wy-coliney/jev-browser-use](https://github.com/wy-coliney/jev-browser-use) | 开发工具 | **1,101** | 5–10x faster browser operations: Jev clicks, Codex thinks and verifies. Built at EZCollegeApp. |
-| 22 [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 应用 / 集成 | **1,100** | An input that becomes what you mean: one text box that morphs into the right UI as you type. Powere… |
+| 🥇 [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) | 独立复现 / 研究 | **36,551** | 独立开放决策模型，提供训练与评测材料；非 TypeSafe 官方模型。 |
+| 🥈 [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 应用 / 集成 | **25,149** | 浏览器 Agent：由 Jev 选择页面操作，结合文本生成模型完成任务。 |
+| 🥉 [jaredpalmer/kev](https://github.com/jaredpalmer/kev) | 独立复现 / 研究 | **11,003** | 基于 Qwen3.5 的独立 Jev-like 决策模型，可自行训练；非官方模型。 |
+| 4 [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | 应用 / 集成 | **8,745** | 中文手机聊天助手：Jev 判断意图和风险，辅助选择回复。 |
+| 5 [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) | 开发工具 | **8,083** | Claude Code 上下文压缩插件：Jev 判断哪些工具记录仍需保留。 |
+| 6 [TheoLeeCJ/SemIf-OpenJev](https://github.com/TheoLeeCJ/SemIf-OpenJev) | 独立复现 / 研究 | **5,055** | Semantic ifs from open models, on a 3090 at home. Independent; not affiliated with Jev or TypeSafe. |
+| 7 [dzhng/jevgrep](https://github.com/dzhng/jevgrep) | 开发工具 | **3,400** | Find code by asking what it does. A CLI for coding agents that uses Jev to discover relevant files … |
+| 8 [jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader) | 应用 / 集成 | **3,186** | One AI trade decision every Monad block. Jev on Kuru MON-USDC. |
+| 9 [typesafe-ai/skills](https://github.com/typesafe-ai/skills) | 官方项目 | **2,958** | 官方 Agent skills：设计和构建 System One 决策工作流。 |
+| 10 [yibie/awesome-jev](https://github.com/yibie/awesome-jev) | 资源合集 | **2,707** | 社区维护的 Jev 项目、集成与讨论索引。 |
+| 11 [TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev) | 独立复现 / 研究 | **2,627** | 独立小型复现：并行决策、动态候选与训练流程；非官方模型。 |
+| 12 [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev) | 应用 / 集成 | **1,758** | Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. (co… |
+| 13 [ollaya-dev/ollaya](https://github.com/ollaya-dev/ollaya) | 独立复现 / 研究 | **1,544** | Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 m… |
+| 14 [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | 开发工具 | **1,411** | Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes… |
+| 15 [realZachi/pg-jev](https://github.com/realZachi/pg-jev) | 应用 / 集成 | **1,397** | Ask your Postgres tables questions in plain language. A PostgreSQL extension powered by TypeSafe's … |
+| 16 [vinnylarouge/jevlike](https://github.com/vinnylarouge/jevlike) | 独立复现 / 研究 | **1,376** | 独立 Jev-like 模型训练实验：对动态候选输出概率；非 TypeSafe 官方模型。 |
+| 17 [awlevin/typesafe-computer-use](https://github.com/awlevin/typesafe-computer-use) | 应用 / 集成 | **1,343** | macOS 桌面自动化：OCR 识别屏幕，Jev 选择下一步操作。 |
+| 18 [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | 应用 / 集成 | **1,147** | Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports. |
+| 19 [receptron/laya](https://github.com/receptron/laya) | 应用 / 集成 | **1,147** | Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONN… |
+| 20 [heyjunpenn/awesome-jev](https://github.com/heyjunpenn/awesome-jev) | 资源合集 | **1,120** | A verified, community-maintained catalog of 997 open-source projects built with Jev. |
+| 21 [anishfn/shapeshift](https://github.com/anishfn/shapeshift) | 应用 / 集成 | **1,101** | An input that becomes what you mean: one text box that morphs into the right UI as you type. Powere… |
+| 22 [wy-coliney/jev-browser-use](https://github.com/wy-coliney/jev-browser-use) | 开发工具 | **1,101** | 5–10x faster browser operations: Jev clicks, Codex thinks and verifies. Built at EZCollegeApp. |
 | 23 [momozi1996/momo-code](https://github.com/momozi1996/momo-code) | 应用 / 集成 | **1,008** | MOMO CODE — RSI \*JEV\*Pi --AI coding agent that evolves with you |
 | 24 [Rizzo-AI-Academy/rizzo-flow](https://github.com/Rizzo-AI-Academy/rizzo-flow) | 应用 / 集成 | **990** | The open, local take on Jev: typed decisions from an LLM, without generating a single token |
-| 25 [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 应用 / 集成 | **970** | Native vLLM serving for Jev decision models |
+| 25 [mode-io/vllm-jev](https://github.com/mode-io/vllm-jev) | 应用 / 集成 | **974** | Native vLLM serving for Jev decision models |
 | 26 [feder-cr/jev](https://github.com/feder-cr/jev) | 独立复现 / 研究 | **934** | jevos: an open-source alternative to Jev and Microsoft-Decision-1. Yes/no decisions, choices and sc… |
 | 27 [jev-chat/jev-chat-windows](https://github.com/jev-chat/jev-chat-windows) | 应用 / 集成 | **924** | JevChat-Windows：聊天窗口旁挂的回复辅助。窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动 |
-| 28 [razorback16/openjev](https://github.com/razorback16/openjev) | 应用 / 集成 | **822** | Open, Jev-compatible System One decision server on DiffusionGemma |
-| 29 [samuelfaj/distill](https://github.com/samuelfaj/distill) | 开发工具 | **793** | 编程 Agent harness 与终端界面，提供 Jev 任务路由。 |
+| 28 [razorback16/openjev](https://github.com/razorback16/openjev) | 应用 / 集成 | **823** | Open, Jev-compatible System One decision server on DiffusionGemma |
+| 29 [samuelfaj/distill](https://github.com/samuelfaj/distill) | 开发工具 | **794** | 编程 Agent harness 与终端界面，提供 Jev 任务路由。 |
 | 30 [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos) | 应用 / 集成 | **787** | macOS 桌面助手：Jev 根据本地识别的控件文字与位置选择点击操作。 |
 
 > 💡 排名按项目当前 Star 总数更新；Star 只作为发现信号，不代表项目质量或官方认可。
@@ -90,7 +90,7 @@
 
 最近成功抓取：2026-12-27T07:10:10Z
 
-本次新增收录 0 篇，累计 351 篇。新增指历史上从未记录过的论文，修订版本不重复计入。
+本次抓取未成功，保留已收录论文；新增数量暂不可确认。
 
 | 论文 | 作者 | 提交时间 |
 | :-- | :-- | :-- |
@@ -462,7 +462,7 @@
 
 ### Hacker News
 
-已更新 · 最近成功抓取: 2026-12-27T07:09:56Z
+已更新 · 最近成功抓取: 2026-12-28T08:04:34Z
 
 | 讨论 | Points | 评论 |
 | :-- | --: | --: |
@@ -485,33 +485,33 @@
 
 ### Hugging Face
 
-已更新 · 最近成功抓取: 2026-12-27T07:09:59Z
+已更新 · 最近成功抓取: 2026-12-28T08:04:37Z
 
 社区上传 / 独立实现；不代表 TypeSafe 官方模型权重。
 
 | Model | ♥ Likes | ↓ Downloads (30d) |
 | :-- | --: | --: |
-| [akhilaaa3/Jev-Omni](https://huggingface.co/akhilaaa3/Jev-Omni) | 450 | 877 |
-| [FunAudioLLM/Qwen-Audio-3.1-Jev](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | 138 | 2,414 |
-| [openbmb/MiniCPM-OCR-Jev](https://huggingface.co/openbmb/MiniCPM-OCR-Jev) | 112 | 128,365 |
-| [com-kotobalabs/open-jev-deberta-v3-large](https://huggingface.co/com-kotobalabs/open-jev-deberta-v3-large) | 74 | 267 |
+| [akhilaaa3/Jev-Omni](https://huggingface.co/akhilaaa3/Jev-Omni) | 451 | 860 |
+| [FunAudioLLM/Qwen-Audio-3.1-Jev](https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev) | 140 | 2,436 |
+| [openbmb/MiniCPM-OCR-Jev](https://huggingface.co/openbmb/MiniCPM-OCR-Jev) | 112 | 128,763 |
+| [com-kotobalabs/open-jev-deberta-v3-large](https://huggingface.co/com-kotobalabs/open-jev-deberta-v3-large) | 74 | 263 |
 | [Meanblock/JEV-CPU](https://huggingface.co/Meanblock/JEV-CPU) | 67 | 0 |
 | [ZefanCai/Open-Jev-9B](https://huggingface.co/ZefanCai/Open-Jev-9B) | 57 | 0 |
-| [ant-intl/Shield-Jev-1.0-9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) | 44 | 206 |
-| [aimeigaoshou/agent-jev](https://huggingface.co/aimeigaoshou/agent-jev) | 43 | 352 |
+| [ant-intl/Shield-Jev-1.0-9B](https://huggingface.co/ant-intl/Shield-Jev-1.0-9B) | 44 | 222 |
+| [aimeigaoshou/agent-jev](https://huggingface.co/aimeigaoshou/agent-jev) | 43 | 317 |
 
 ### 新闻 / 文章
 
-已更新 · 最近成功抓取: 2026-12-27T07:10:00Z
+已更新 · 最近成功抓取: 2026-12-28T08:04:38Z
 
 - [Jev creator TypeSafe closes $870M round at $7.5B valuation - SiliconANGLE](https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2g4ZHdQUklIb2J6eVJ1cjRpRlFERm54WGxwckJqVlZFTV9wbVFfOC04bW9jR2dCZERRbDh4aG1IVE5qNnhJWHhPSGhVVUpvODBZSjVnOVMydGxKYjlmcWdDam1jWEIxRV9wWmdnVUVwS3RWMVI0T2JxeE1ldmd6STdnVG10MWo3RWVJUlVwYmdFeEh1ZTBsbQ?oc=5)
-- [TypeSafe AI发布Jev 1.14，新增图像及边界框功能、上下文扩至4倍 - TradingView](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSSVVTaG0ya1hBZTcwQnRSbHhIbHltSC1YTXFrUFlNOFBEajdlQnNvV09KUnFKZWFDb0NaZGt2WHYydGI0SlpCS3ROLXpBQmFqd3FYRVN4aXd1WlE5OTdOMHZKNmEyQQ?oc=5)
+- [TypeSafe AI 发布 Jev：一种只返回类型化概率而非文本的决策模型 - InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lRlpWY1dacDdNcnVXQUptSWp6QURRWlRSbWM0RzE3SHZOeWF0R1J1endrQlVCclFKV0pEMHZxU294c3J2UGVsTnd4dlFjYW5FdTdfazhwdjFfTTcxb2c?oc=5)
+- [TypeSafe launched Jev because sequential LLMs are "totally useless for computers" - The New Stack](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zYlhYOUtCRTZBTUJ2d1gtNUVtdy1oZmVYb3owYWNBQklaMjV6RXVrd3JOcF9XWXBpQ242d2hJZjlreE4wTU1HLXZGUXgxWFRqZUI3R3NPR3g5MUk?oc=5)
+- [TypeSafe AI的Jev全面开放 注册用户获5美元额度 - 观点网](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyWWt2cnc2U2NwbTg0cm84NTZCZVVuejF2UVNhaWFUTmRKRU45RDVMWjhNUkhBV0QybDNUYk5NanVzRVBXZEdiOHU3SHBmNlRFaElySWVFQlM4cnd3SW9Bdmt3?oc=5)
 - [Understanding Jev, the new model everyone is talking about - Understanding AI \| Timothy B. Lee](https://news.google.com/rss/articles/CBMif0FVX3lxTE81QnpXRFVfT3RDLTExelpua1gtWFgzNGFETl9UWmROeVRaWXprYk45dmYzUDNoV2o0dldkaG9CblE2SEJkMmk4VU5rY3I0WnJEOWZ4endiWEQzU3ZjcmJjaEttXzNoZlU2dGZJcW1GelFzVy02R2N0TEt3WUZlbkE?oc=5)
 - [Jev Model 与 Jev 1.13：TypeSafe AI 的 System One 详解 - OrcaRouter](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jQ19EX0lWeURhTW9hdFBfYmFjcU1VcllXLW1BQ0YyNXY1M196enhrNFpHeDlKbnkyZ09BWkhMeWlHd0pJZEdLTnE0X01ONUpKV0E?oc=5)
-- [TypeSafe launched Jev because sequential LLMs are "totally useless for computers" - The New Stack](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zYlhYOUtCRTZBTUJ2d1gtNUVtdy1oZmVYb3owYWNBQklaMjV6RXVrd3JOcF9XWXBpQ242d2hJZjlreE4wTU1HLXZGUXgxWFRqZUI3R3NPR3g5MUk?oc=5)
-- [Jev开发商TypeSafe AI完成8.7亿美元融资 估值75亿美元 红杉参投 - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Wc0Z0SV9vNXdOSVkwVHlCQzlzeFNXOU9EWG1xT1dDU2VISmxJX2pJRHRSR0RSYXR6Smk4cFc3a05UdkJ6QUVNeVlmVG9XVDMtZGc?oc=5)
 - [An Independent Evaluation of TypeSafe's Jev - Vals AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1saEZIRzY1amtLT0FzZjRKZEp4UEtJZHFZLXJ6TXZDS05KVnJNUzd2bWM2Y2M5UV9NMUhLRzUyS3MxNWljRDVKZ2ZrX0dBRGlnakFzcC1CVUZEWFB4bHpRaU9sZUtKQQ?oc=5)
-- [TypeSafe AI 是谁？从 RLHF 到 Jev 的一次"反向下注" - 腾讯云](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdkExejlpM2V4Mk11bTZQZmFFcjZldkFJZ2JNMFRNWVFNSklxaXR5SlVVUk1YU2dDY3k2My1SbmRSLUpxbGMtV18yZUVHcG5hS1ZRTnNmTUVyYVpCUXdSeg?oc=5)
+- [Jev开发商TypeSafe AI完成8.7亿美元融资 估值75亿美元 红杉参投 - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Wc0Z0SV9vNXdOSVkwVHlCQzlzeFNXOU9EWG1xT1dDU2VISmxJX2pJRHRSR0RSYXR6Smk4cFc3a05UdkJ6QUVNeVlmVG9XVDMtZGc?oc=5)
 
 <a id="curated-resources"></a>
 
@@ -541,11 +541,11 @@
 GitHub 每条 query 按 Star 降序取配置页数；这是有界检索，不是全站普查。fork、归档、明确无关项被排除，相关性采用元数据 / README 规则和核验种子。
 
 - jev in:name,description fork:false archived:false stars:&gt;=2 — 200 / 3059（达到页数上限）
-- topic:jev fork:false archived:false — 200 / 3114（达到页数上限）
-- jev typesafe in:readme fork:false archived:false stars:&gt;=5 — 200 / 2915（达到页数上限）
+- topic:jev fork:false archived:false — 200 / 3115（达到页数上限）
+- jev typesafe in:readme fork:false archived:false stars:&gt;=5 — 200 / 2918（达到页数上限）
 - org:typesafe-ai fork:false archived:false — 10 / 10
-- jev in:name,description fork:false archived:false pushed:&gt;=2026-11-27 — 200 / 2655（达到页数上限）
-- jev typesafe in:readme fork:false archived:false pushed:&gt;=2026-11-27 — 200 / 8781（达到页数上限）
+- jev in:name,description fork:false archived:false pushed:&gt;=2026-11-28 — 200 / 2642（达到页数上限）
+- jev typesafe in:readme fork:false archived:false pushed:&gt;=2026-11-28 — 200 / 8757（达到页数上限）
 
 完整结果与时间戳：[JSON 数据](data/latest.json) · [历史快照](data/history) · [方法说明](docs/methodology.md)
 
